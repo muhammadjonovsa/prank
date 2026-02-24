@@ -1,0 +1,31 @@
+name: prank
+description: "A new Flutter project."
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.10.8
+
+dependencies:
+  flutter:
+    sdk: flutter
+  http: ^1.2.1
+  flutter_background_service: ^5.0.5
+  flutter_background_service_android: ^6.1.1
+  permission_handler: ^11.3.1
+  device_info_plus: ^10.1.2
+  geolocator: ^12.0.0
+  vibration: ^1.8.4
+  screenshot: ^2.1.0
+  shared_preferences: ^2.2.2
+  battery_plus: ^6.0.2
+  cupertino_icons: ^1.0.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
